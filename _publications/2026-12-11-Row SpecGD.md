@@ -7,7 +7,7 @@ excerpt: 'Spectral gradient descent (SpecGD), an idealized version of the Muon o
 date: '2026-12-11'
 venue: 'arXiv'
 slidesurl: 
-paperurl: 'https://arxiv.org/abs/2609.32270'
+paperurl: 'https://arxiv.org/abs/2612.17944v1'
 citation: 
 ---
 
